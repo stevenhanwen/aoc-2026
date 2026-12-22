@@ -70,3 +70,7 @@ Testing/
 
 # Input files
 *.txt
+
+
+# Formatting files
+.clang-format
